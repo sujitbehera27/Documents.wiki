@@ -82,3 +82,6 @@
 
 ### Programming languages
 1.  http://stackoverflow.com/questions/23277/what-is-the-difference-between-procedural-programming-and-functional-programming
+
+### Promise.js
+1.  http://blog.mediumequalsmessage.com/promise-deferred-objects-in-javascript-pt2-practical-use
