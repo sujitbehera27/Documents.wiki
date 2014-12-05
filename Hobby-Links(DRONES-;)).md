@@ -5,5 +5,6 @@
 2.https://code.google.com/p/kk-multicopter/wiki/GettingStarted
 
 ### KK flight controller board
-1.http://www.seeedstudio.com/wiki/KKmulticontroller
-2.http://www.seeedstudio.com/wiki/images/e/e0/KKmulticontroller_v5.5.pdf
+
+1.http://www.seeedstudio.com/wiki/KKmulticontroller.
+2.http://www.seeedstudio.com/wiki/images/e/e0/KKmulticontroller_v5.5.pdf.
