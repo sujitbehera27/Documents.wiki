@@ -10,3 +10,6 @@
 
 1.  http://www.seeedstudio.com/wiki/KKmulticontroller.
 2.  http://www.seeedstudio.com/wiki/images/e/e0/KKmulticontroller_v5.5.pdf.
+
+### Transmitter settings
+1. http://www.rcgroups.com/forums/showthread.php?t=2254308 (for hexacopter F550)
