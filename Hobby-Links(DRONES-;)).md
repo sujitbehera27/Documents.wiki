@@ -9,6 +9,8 @@
 ### KK flight controller board
 2.  http://www.modelbouwforum.nl/forums/multicopters/138534-hexacopter.html
     (Quad copter step by step guide)
+3.  https://multicopterbuild.wordpress.com/how-tos/quadcopter/
+    (Quadcopter set up complete guide)
 
 1.  http://www.seeedstudio.com/wiki/KKmulticontroller.
 2.  http://www.seeedstudio.com/wiki/images/e/e0/KKmulticontroller_v5.5.pdf.
