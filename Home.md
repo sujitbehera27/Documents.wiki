@@ -1,6 +1,8 @@
 ### Comparisions
 1.  http://solr-vs-elasticsearch.com/
 
+### R Links
+1.  http://rfunction.com
 
 ### Javascript Design Patterns
 1.  http://addyosmani.com/resources/essentialjsdesignpatterns/book/#constructorpatternjavascript
