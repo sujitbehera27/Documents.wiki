@@ -58,6 +58,25 @@ nodes
 possible
   * Data is replicated multiple times on the system for increased
 availability and reliability
+*  When data is loaded into the system, it is split into ‘blocks’
+  * Typically 64MB or 128MB
+*  Map tasks (the first part of the MapReduce system) work on
+relatively small portions of data
+  * Typically a single block
+*  A master program allocates work to nodes such that a Map task
+will work on a block of data stored locally on that node
+  * Many nodes work in parallel, each on their own part of the overall
+dataset
+  ### Fault Tolerance
+If a node fails, the master will detect that failure and re-assign the
+work to a different node on the system
+*  Restarting a task does not require communication with nodes
+working on other portions of the data
+*  If a failed node restarts, it is automatically added back to the
+system and assigned new tasks
+*  If a node appears to be running slowly, the master can
+redundantly execute another instance of the same task
+  * Results from the first to finish will be used
 * Data integration
 * Data processing
 * Workflow scheduling
