@@ -27,6 +27,24 @@ machines for a single job
   * At compute time, data is copied to the compute nodes.
   * Fine for relatively limited amounts of data
 
+### The Motivation For Hadoop
+*  **Partial Failure Support**:The system must support partial failure
+  * Failure of a component should result in a graceful degradation of
+application performance
+  * Not complete failure of the entire system
+*  **Data Recoverability:**If a component of the system fails, its workload should be
+assumed by still-functioning units in the system
+  * Failure should not result in the loss of any data
+*  **Component Recovery:**If a component of the system fails and then recovers, it should
+   be able to rejoin the system
+  * Without requiring a full restart of the entire system
+*  **Consistency:** Component failures during execution of a job should not affect
+   the outcome of the job
+   * Adding load to the system should result in a graceful decline in
+   performance of individual jobs
+   * Not failure of the system
+*  **Scalability:**Increasing resources should support a proportional increase in
+   load capacity
 
 * Data integration
 * Data processing
