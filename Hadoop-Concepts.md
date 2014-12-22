@@ -67,7 +67,7 @@ relatively small portions of data
 will work on a block of data stored locally on that node
   * Many nodes work in parallel, each on their own part of the overall
 dataset
-  ### Fault Tolerance
+**Fault Tolerance:**
 If a node fails, the master will detect that failure and re-assign the
 work to a different node on the system
 *  Restarting a task does not require communication with nodes
@@ -77,6 +77,7 @@ system and assigned new tasks
 *  If a node appears to be running slowly, the master can
 redundantly execute another instance of the same task
   * Results from the first to finish will be used
+**Layers**
 * Data integration
 * Data processing
 * Workflow scheduling
