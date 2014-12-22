@@ -1,0 +1,34 @@
+### Problems with Traditional Large-Scale Computation
+Traditionally, computation has been processor-bound
+* Relatively small amounts of data
+* Significant amount of complex processing performed on that data
+* For decades, the primary push was to increase the computing
+  power of a single machine
+* Faster processor, more RAM
+
+### problems with Distributed Systems
+*  Moore’s Law: roughly stated, processing power doubles every
+two years
+*  Even that hasn’t always proved adequate for very CPU-intensive
+jobs
+*  Distributed systems evolved to allow developers to use multiple
+machines for a single job
+  * MPI
+  * PVM
+  * Condor
+* Programming for traditional distributed systems is complex
+  * Data exchange requires synchronization
+  * Finite bandwidth is available
+  * Temporal dependencies are complicated
+  * It is difficult to deal with partial failures of the system
+  * Developers spend more time designing for failure than they
+    do actually working on the problem itself
+  * Typically, data for a distributed system is stored on a SAN
+  * At compute time, data is copied to the compute nodes.
+  * Fine for relatively limited amounts of data
+
+
+* Data integration
+* Data processing
+* Workflow scheduling
+* Monitoring
