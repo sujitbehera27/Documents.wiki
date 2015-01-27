@@ -1,3 +1,6 @@
+### Hadoop Links
+1.  http://blog.andreamostosi.name/big-data/
+
 ### Comparisions
 1.  http://solr-vs-elasticsearch.com/
 
