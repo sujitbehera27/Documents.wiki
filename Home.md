@@ -1,6 +1,10 @@
 ### Hadoop Links
 1.  http://blog.andreamostosi.name/big-data/
 
+Hortonworks Set up
+1.https://cwiki.apache.org/confluence/display/AMBARI/Install+Ambari+1.7.0+from+Public+Repositories
+2.http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.0.9.0/bk_installing_manually_book/content/rpm-chap1-6.html
+
 ### Comparisions
 1.  http://solr-vs-elasticsearch.com/
 
