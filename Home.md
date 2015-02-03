@@ -1,6 +1,9 @@
 ### Hadoop Links
 1.  http://blog.andreamostosi.name/big-data/
 
+### Text Mining
+1.http://tedunderwood.com/2012/08/14/where-to-start-with-text-mining/
+
 Hortonworks Set up
 1.https://cwiki.apache.org/confluence/display/AMBARI/Install+Ambari+1.7.0+from+Public+Repositories
 2.http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.0.9.0/bk_installing_manually_book/content/rpm-chap1-6.html
